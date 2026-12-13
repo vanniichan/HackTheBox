@@ -30,6 +30,7 @@
 |25| Editor | Linux | [Link](https://app.hackthebox.com/machines/684) | [Link](https://github.com/vanniichan/HackTheBox/blob/main/Editor/WriteUp.md) |
 |26| Puppy | Windows | [Link](https://app.hackthebox.com/machines/Puppy) | [Link](https://github.com/vanniichan/HackTheBox/blob/main/Puppy/WriteUp.md) |
 |27| Touch | Windows | [Link](https://app.hackthebox.com/machines/Touch) | [Link](https://github.com/vanniichan/HackTheBox/blob/main/Touch/WriteUp.md) |
+|28| DarkTrust | Windows | [Link](https://app.hackthebox.com/machines/DarkTrust) | [Link](https://github.com/vanniichan/HackTheBox/blob/main/DarkTrust/WriteUp.md) |
 ## Sherlocks
 | STT | Name Sherlock | Category | Room | Write Up |
 | --- | --- | --- | --- | --- |
