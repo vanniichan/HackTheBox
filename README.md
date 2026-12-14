@@ -66,6 +66,7 @@
 |30| SaSync | DFIR | [Link](https://app.hackthebox.com/sherlocks/SaSync) | [Link](https://github.com/vanniichan/HackTheBox/blob/main/SaSync/WriteUp.md)
 |31| Phantom | DFIR | [Link](https://app.hackthebox.com/sherlocks/Phantom) | [Link](https://github.com/vanniichan/HackTheBox/blob/main/Phantom/WriteUp.md)
 |32| Arcadia'sCompromise | DFIR | [Link](https://app.hackthebox.com/sherlocks/Arcadia'sCompromise) | [Link](https://github.com/vanniichan/HackTheBox/blob/main/Arcadia'sCompromise/WriteUp.md)
+|33| AfterHours | DFIR | [Link](https://app.hackthebox.com/sherlocks/AfterHours) | [Link](https://github.com/vanniichan/HackTheBox/blob/main/AfterHours/WriteUp.md)
 ## Challenges
 | STT | Name Challenge | Category | Room | Write Up |
 | --- | --- | --- | --- | --- |
